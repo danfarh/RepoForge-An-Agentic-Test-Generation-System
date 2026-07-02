@@ -1,0 +1,33 @@
+[project]
+name = "repoforge-ai"
+version = "0.1.0"
+description = "Agentic Test Generation System for Public Code Repositories"
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "shiny>=1.0.0",
+    "pydantic>=2.0",
+    "chromadb>=0.5.0",
+    "pytest>=8.0",
+    "gitpython>=3.1.0",
+    "httpx>=0.24",
+    "python-dotenv>=1.0.0",
+    "google-generativeai>=0.7.0",
+    "django>=4.2",
+    "djangorestframework>=3.14",
+    "pytest-django>=4.8"
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "black"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
